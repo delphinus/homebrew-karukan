@@ -7,19 +7,14 @@
 class KarukanServer < Formula
   desc "Neural kana-kanji conversion server of karukan"
   homepage "https://github.com/togatoga/karukan"
-  # pinned commit: 2f0a00a1802538b668e11b49760d4a97f717b637 (2026-11-21)
-  url "https://github.com/togatoga/karukan/archive/2f0a00a1802538b668e11b49760d4a97f717b637.tar.gz"
+  # pinned commit: 9e98d966d2481d2aefe9910416ce78778462fca6 (2026-12-06)
+  url "https://github.com/togatoga/karukan/archive/9e98d966d2481d2aefe9910416ce78778462fca6.tar.gz"
   # The version of karukan-cli in Cargo.toml, then the date of the commit:
   # the Cargo version stays 0.1.0 while master moves.
-  version "0.1.0.20261121"
-  sha256 "03b6c00bda59124d0312de49ed6f8de729f84c694b30a1e47b4b82cb97e4d1a4"
+  version "0.1.0.20261206"
+  sha256 "7b350e081ab67abf87e28753acd068d8be4959364fedb18bebc57297f801b9d3"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/togatoga/karukan.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/delphinus/homebrew-karukan/releases/download/karukan-server-0.1.0.20261121"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "0a123974d829f68c755731ee7cfc111a0c10e110a78476c25d446028a902ff5c"
-  end
 
   depends_on "cmake" => :build
   depends_on "rust" => :build
